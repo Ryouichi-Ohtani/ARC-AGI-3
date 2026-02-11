@@ -1,0 +1,3 @@
+ python3 10_transformer_base.py  --num_epochs 1000 --batch_size 16 --d_model 128 --nhead 4 --num_layers 4  --val_interval 10  --train_size 50 --val_size 500 --val_loss_threshold 0.05 --val_acc_threshold 0.9995 --splits  as66-0 as66-1 as66-2 as66-3 as66-4 as66-5 as66-6 as66-7 --patience 3
+
+ python3 10_transformer_base.py  --num_epochs 1000 --batch_size 16 --d_model 128 --nhead 4 --num_layers 4  --val_interval 10  --train_size 100 --val_size 500 --val_loss_threshold 0.05 --val_acc_threshold 0.9995 --splits  as66-0 as66-1 as66-2 as66-3 as66-4 as66-5 as66-6 as66-7 --patience 3
